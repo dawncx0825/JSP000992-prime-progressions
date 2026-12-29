@@ -1,0 +1,26 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Built or up to date: 215 modules
+Erdos1187.erdos_1187.parts.i (k : ℕ) :
+  3 ≤ k →
+    ∀ (κ : Type) [Finite κ] (c : ℤ → κ),
+      ∃ S, S.IsAPOfLength ↑k ∧ (∀ n ∈ S, ∃ p, Nat.Prime p ∧ ↑p = n) ∧ ∃ γ, ∀ n ∈ S, c n = γ
+Erdos1187.erdos_1187.parts.ii :
+  ¬∀ (k : ℕ),
+      3 ≤ k →
+        ∀ (κ : Type) [Finite κ] (c : ℤ → κ), ∃ a p S, Nat.Prime p ∧ S.IsAPOfLengthWith (↑k) a ↑p ∧ ∃ γ, ∀ n ∈ S, c n = γ
+JSP992.positive_primes (k : ℕ) {κ : Type} [Finite κ] (c : ℕ+ → κ) (B : ℕ) :
+  ∃ x d, B < ↑x ∧ 0 < d ∧ ∃ γ, ∀ i < k, Nat.Prime ↑(JSP992.term x d i) ∧ c (JSP992.term x d i) = γ
+JSP992.positive_obstruction :
+  ∃ c, ∀ (k : ℕ), 3 ≤ k → ∀ (x : ℕ+) (p : ℕ), Nat.Prime p → ¬∃ γ, ∀ i < k, c (JSP992.term x p i) = γ
+JSP992.prime_pattern {κ : Type} [Finite κ] (c : ℤ → κ) (S : Finset ℕ) (B : ℕ) :
+  ∃ x d, B < x ∧ 0 < d ∧ ∃ γ, ∀ t ∈ S, Nat.Prime (x + d * t) ∧ c ↑(x + d * t) = γ
+'GreenTao.green_tao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP992.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP992.image_AP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP992.prime_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP992.stripe_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP992.avoids_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1187.erdos_1187.parts.i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1187.erdos_1187.parts.ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP992.positive_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP992.positive_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

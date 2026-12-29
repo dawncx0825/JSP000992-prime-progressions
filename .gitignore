@@ -1,0 +1,7 @@
+.DS_Store
+lean/.lake/
+lean/Wikipedia/
+*.aux
+*.log
+*.out
+__pycache__/

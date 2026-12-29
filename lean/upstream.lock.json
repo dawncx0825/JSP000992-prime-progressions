@@ -1,0 +1,1165 @@
+{
+  "commit": "8822f7ddef30fadbd92e1c6ab4ed897af356af5e",
+  "modules": {
+    "Wikipedia/GreenTao/All.lean": {
+      "sha256": "95aa0a0c5f079f40f1dcbc0ec0812d9ef4a47435cea620a93bda4a5963500be0"
+    },
+    "Wikipedia/GreenTao/ArithmeticProgression/Basic.lean": {
+      "sha256": "51a1fdeb691bcfe59ecf152527b1f7c2f60895234a12b6dc072f5af4dbf5373e"
+    },
+    "Wikipedia/GreenTao/ArithmeticProgression/ShortIntervalLift.lean": {
+      "sha256": "ea2e29996ae3ed612ed64a9c47f7000e2341f36b7b6a901f1803141bbe750e96"
+    },
+    "Wikipedia/GreenTao/Assembly.lean": {
+      "sha256": "aab72cd2fbebccd0b39162696029e2360c0b9558167c0a346e2fce3768088248"
+    },
+    "Wikipedia/GreenTao/AsymptoticAssembly.lean": {
+      "sha256": "65205c010249709abdd9bc10f2f4bbc1cc496d5ca595a270c8b2655e4d061619"
+    },
+    "Wikipedia/GreenTao/CofinalPrimeModulusAssembly.lean": {
+      "sha256": "e41ae72a2f577c4d8d3b508c43fd86b86e535a00346a172fc53f296a77735ed2"
+    },
+    "Wikipedia/GreenTao/CofinalPrimeTransference.lean": {
+      "sha256": "1baef77fdaa28bb1b0892996dfa6b9676b8c29165deaaebe576a53f986b71e5f"
+    },
+    "Wikipedia/GreenTao/DiagonalNegligibility.lean": {
+      "sha256": "a93d652d8a3e4e21df0030fa7862d342721e76a68cc4cb2f5679797acf6974d6"
+    },
+    "Wikipedia/GreenTao/FinalTransferenceAssembly.lean": {
+      "sha256": "a62bf2b5e76e581c1824c8c1abd7422d77ca4351fda97440e13e2195f0f48d4a"
+    },
+    "Wikipedia/GreenTao/LinearForms/Condition.lean": {
+      "sha256": "77ef63c668bcfb837dacac067feb2b941ea35ca156226112e9f56583dc7ad40c"
+    },
+    "Wikipedia/GreenTao/LinearForms/Geometry.lean": {
+      "sha256": "b7466c1c84d16fa9443885fc3c78faa283c8d7639d430e8eb23d0327f0b3f9b8"
+    },
+    "Wikipedia/GreenTao/LinearForms/Independence.lean": {
+      "sha256": "2c9d2b647d0cb8eaee15896d39bdfa58d55f0cb92ed9a55d5b80d11341407620"
+    },
+    "Wikipedia/GreenTao/Majorization.lean": {
+      "sha256": "c6e52ae160bd7bef4e5cfb3221c99cb6906a25f15c8be6302dd685aaac361509"
+    },
+    "Wikipedia/GreenTao/Parameters.lean": {
+      "sha256": "fc037ab87dcf2641576a26addfa17f7277dfa1e1241b741306e6e05626696420"
+    },
+    "Wikipedia/GreenTao/Primes/Chebyshev.lean": {
+      "sha256": "39a1be0f8e58eecf02bbacff99faffac1b699f82ec5326ff7008b078637c2d6f"
+    },
+    "Wikipedia/GreenTao/Primes/Extraction.lean": {
+      "sha256": "3da057c8fc7d30362455cfb49abed62950cd6bca34509356c6ff81ea8a86c7f2"
+    },
+    "Wikipedia/GreenTao/Primes/ReducedResidues.lean": {
+      "sha256": "b3a0428e732e56389badc35c50e27e7977d44a47bf378f7cb9cd9b9aa9ba4fa9"
+    },
+    "Wikipedia/GreenTao/Primes/SmallProgressions.lean": {
+      "sha256": "59922cd9ddadf75607ff8574c21d2cdf904e75164fa728198fcfb904772d419f"
+    },
+    "Wikipedia/GreenTao/Primes/WTrick.lean": {
+      "sha256": "6e6c16632a1eb8f764682993fc06940aebd4ee31de07bcf0be4bebd9f0138149"
+    },
+    "Wikipedia/GreenTao/Primes/WTrickDensity.lean": {
+      "sha256": "788e7e3de8e18c14b2143263f6b45efc213eddce9044b826f9770bf3a717ec2f"
+    },
+    "Wikipedia/GreenTao/ReducedResidueCofinalTransference.lean": {
+      "sha256": "211545f87e0826d029de49031c94813001e95e5da0b2d7667409a6dac0867002"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalCarryAverageInterior.lean": {
+      "sha256": "adcda5487e2103881e8f87958398b188763a3292b408a1af2827cb0a2f54f214"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalCarryBoundaryBound.lean": {
+      "sha256": "891c83d3bbe88323a44f2cd490f76bba88f97f0d874a57c18e07e533d4c4deab"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalCarryCellDiscrepancy.lean": {
+      "sha256": "a9e8305de0a6e5a25de39a468b4eddc719c44aea7307475577350dfd4698b362"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalCarryCellPartition.lean": {
+      "sha256": "c4f8acc6d56f23c785f25dcdf6425eb637a6ac6eccd9c5246d338353c5aefba6"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalCarryEulerBridge.lean": {
+      "sha256": "f21ebec8bbeaeff0f6f8b9e4879f2097e40f1a017b3bcf7c0fde8bc5914a6bc8",
+      "ported": "97b1f433a50e9cefef7cbf23f9d43245d9a5c42d0ac0376482634fe0438eb51c",
+      "edits": [
+        [
+          16753,
+          16753,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalCarryFourierNormalization.lean": {
+      "sha256": "282c7586206941fea98d25e94f7d765161ca8034a67bedf79c027e919dadc445"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalCompleteMainTermBridge.lean": {
+      "sha256": "ae67ffaa51142b9bba56c98acbb080d27824504c1c62e2da14a64b0f8e9c848b",
+      "ported": "e44770f5e392b9250919dd66c9ca2b86f8184cbde2523ce41d1a937b942a7833",
+      "edits": [
+        [
+          9789,
+          9789,
+          "set_option maxHeartbeats 800000 in\n"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalCyclicBoundaryLimit.lean": {
+      "sha256": "7162e1c39c7b176be26b330a962cd4640423aed9ad8c1d1743bc80c0dbc6a305"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalDivisorExpansion.lean": {
+      "sha256": "a005d0b1246f7dcea8be7ce0c59f797e8b0aa8c25e9ed520a25167f01b0dfc86"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalDivisorIntegralCancellation.lean": {
+      "sha256": "da667519fdb3bc3b73b213cf75126f86f75eb3f3a04c9153b1ee32744665463e"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalDivisorRankinMassPolylog.lean": {
+      "sha256": "8455fc404d1f238b9a069f2981e92c70ad958049cd66b3c7e85d74a7a1ba4c5a",
+      "ported": "bd7e0690b4560a6f378288ce740c271f9f6b22bc5d80256867e82d5e47a017d1",
+      "edits": [
+        [
+          3761,
+          3761,
+          "₀"
+        ],
+        [
+          9301,
+          9301,
+          "₀"
+        ],
+        [
+          14005,
+          14018,
+          "zero_le_one : (0 : ℝ) ≤ 1"
+        ],
+        [
+          21664,
+          21664,
+          "₀"
+        ],
+        [
+          24886,
+          24886,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalDivisorRankinTruncation.lean": {
+      "sha256": "c475b664b96943af432b0d6dab3f7c9c7ed81e5fc1bb688d3a8ef2a073da2e1d",
+      "ported": "2561395419f159fbe332ffd3cefff54a75dc86d3bf1f7a3678f4cb91aed3060c",
+      "edits": [
+        [
+          5852,
+          5852,
+          "₀"
+        ],
+        [
+          6145,
+          6145,
+          "₀"
+        ],
+        [
+          20937,
+          20937,
+          "set_option maxHeartbeats 900000 in\n"
+        ],
+        [
+          21967,
+          21967,
+          "refine continuous_finsetSum _ fun carry _ =>\n    continuous_const.mul (continuous_finsetSum _ fun support _ =>\n      Continuous.mul ?_ continuous_const)\n  refine Continuous.sub (continuous_finsetSum _ fun z _ => ?_)\n    (Continuous.mul ?_ (continuous_finsetProd _ fun p _ =>\n      continuous_const.mul (continuous_finsetProd _ fun q _ => ?_)))\n  · refine Continuous.mul (continuous_finsetProd _ fun q _ => ?_)\n      (continuous_finsetProd _ fun q _ => ?_) <;> fun_prop\n  · refine Continuous.mul (continuous_finsetProd _ fun q _ => ?_)\n      (continuous_finsetProd _ fun q _ => ?_) <;> fun_prop\n  · "
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalDivisorTruncation.lean": {
+      "sha256": "d0f027affd01dbacef90d8f528f82cbcc5e6f67844a82508ac4fb74e15f75828",
+      "ported": "1feea6ee354cc36ec309884157a2a7705e9e7719314f1705cf274e1abc95d571",
+      "edits": [
+        [
+          14291,
+          14291,
+          "₀"
+        ],
+        [
+          14655,
+          14655,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalDivisorTruncationLimit.lean": {
+      "sha256": "2bb19e1df7c5ff53c9e1456f61bc25a1dd1819b5d7826afa80c17fd262956c65"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalEulerCompletion.lean": {
+      "sha256": "d29f079256495e0b582b8ece936bcc757df2af7c723502825150980bdba1ab3b",
+      "ported": "589216d9766b3180d13cabea751b1d1266ce17e7d82d47c21eaa5dc7e5cc0793",
+      "edits": [
+        [
+          26325,
+          26325,
+          "₀"
+        ],
+        [
+          36871,
+          36881,
+          ""
+        ],
+        [
+          41532,
+          41544,
+          ""
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCanonicalEulerCompletionTail.lean": {
+      "sha256": "ba8a31a080750e67b76f38a1b6ab5caf095236e2882b4a6c763cb09e082be498",
+      "ported": "d24ed93cfc8800764522c732c394633e07b65798d0b9ac30ef7760f0df0c6932",
+      "edits": [
+        [
+          7879,
+          7879,
+          "₀"
+        ],
+        [
+          8528,
+          8528,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryBlockBoundary.lean": {
+      "sha256": "ce2e0bd1139aa054b32c7d7bf6fa00190cb8f4f22941f8eec8b4eb179b23d9b4"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryBlockEulerBridge.lean": {
+      "sha256": "e369d5b9c7f2b8ddf7830c4eb167e1c5d6bf18f68974a2ff5204ac13839a38d5",
+      "ported": "8ecf55cae7c4a7aa39dc8299f8991a244b2f0194a37f07e6911c982fdf0c7ea0",
+      "edits": [
+        [
+          22316,
+          22316,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryDivisorExpansion.lean": {
+      "sha256": "861e7c946df643162ed4d8e1dcd8c449df285f34932b31c4ce37cb833ab59f6f"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryEulerFactorization.lean": {
+      "sha256": "791a64d50db0365060f0c5a55df5443d089a5f492f08e19af0e962dcf80d285c"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryEulerTail.lean": {
+      "sha256": "f1e6ff6e59e1c8a4395adf0248eccf8c0a7d4a3dadcbe4ebfe08a327a57f2d21"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryFourierBridge.lean": {
+      "sha256": "8cafc5fd98582cad460105c4f6f45cb60cff581403d122640d4364a49b0e501a"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryFourierEulerNormalization.lean": {
+      "sha256": "6c253e3551c4b1f541186d7076c8f57e6fbfbececc05ab3bf436730827ddf912"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryFourierTailBound.lean": {
+      "sha256": "2fd715de6ff28c0e16f002d5ddcf8af7547c50574f3eb666339d8d5b7ea2d162",
+      "ported": "d20c08ba0737222cf323575dc956aa262c338913458c29ee8d78e6be41f2d5bc",
+      "edits": [
+        [
+          4553,
+          4553,
+          "₀"
+        ],
+        [
+          11175,
+          11175,
+          "₀"
+        ],
+        [
+          25652,
+          25652,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryFourierTailPolylog.lean": {
+      "sha256": "e23702db2e816702156e50eeae723c1b8fc924221f08a8a1d5f5f61e0c0e8e2b"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCarryHarmonicLcmEulerBound.lean": {
+      "sha256": "80caec66b90c6e3f7c5d9bea923758a335a0a9b06f21f6af2e9add1a7428bd17"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZCongruenceBoundary.lean": {
+      "sha256": "8673a9caed7a22338a84227a0f82c3ede5197f53e9a21c368d1484a76be819b2",
+      "ported": "02bf9b7b1241979f452809a12130758403a20608ce588afe36105a9db55e651e",
+      "edits": [
+        [
+          29620,
+          29620,
+          "₀"
+        ],
+        [
+          31634,
+          31634,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CFZEulerProductControl.lean": {
+      "sha256": "f5b32cf1d1a40e5f2bd966b00a30a36d705eba87aa35e3fed8dd1a0e06e681b1"
+    },
+    "Wikipedia/GreenTao/Sieve/CFZUniformFiniteFourierCorrection.lean": {
+      "sha256": "3336db546276b00dd39cef5c4db995c99b2b8e9b24e18c5a8e9c1756b78d3662"
+    },
+    "Wikipedia/GreenTao/Sieve/ComplexEulerProductComparison.lean": {
+      "sha256": "9588e40520015160e408013b83bcd7a0f0bcb9c61d3f25b15cea9d9aed558899"
+    },
+    "Wikipedia/GreenTao/Sieve/ComplexEulerProductTail.lean": {
+      "sha256": "2fb1314c18160f17a19670cb7913e73d43f9db246cd863e6a864476ee11bb5c9"
+    },
+    "Wikipedia/GreenTao/Sieve/ComplexLocalFactorControl.lean": {
+      "sha256": "70a1565098eb14e7b72f341c1737ac21c0235956f576e413d689fb80d21d695f",
+      "ported": "cc4a49d9ce6468b4f0eb7186855360750d4e76a866c43abc016560f4ce78873e",
+      "edits": [
+        [
+          23360,
+          23360,
+          "₀"
+        ],
+        [
+          27138,
+          27138,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/ComplexZetaModelComparison.lean": {
+      "sha256": "457d79b502f89930d9565cb83f8943dd4746da35e8e6fe58f2f9ec0396650311",
+      "ported": "080a06d1b987c3bfd8b4194f07f046aad16e02f38179757b21aab91b6508eb6b",
+      "edits": [
+        [
+          4298,
+          4298,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/CongruenceAverage.lean": {
+      "sha256": "f1db169605684aee4902e3bff55c26241487a0c528428ee05e73111a46082515"
+    },
+    "Wikipedia/GreenTao/Sieve/CutoffNormalizerIntegral.lean": {
+      "sha256": "4a10b0030beb26256b709fe9704dedc503bdeba6e0d375300c3db45033d493e9"
+    },
+    "Wikipedia/GreenTao/Sieve/CutoffNormalizerProduct.lean": {
+      "sha256": "b131d7fea7159782c8ac88ae2493d143df695c7bac60e4d6ebabebfcbe7cbdc5"
+    },
+    "Wikipedia/GreenTao/Sieve/CutoffZetaSingularKernel.lean": {
+      "sha256": "766dff64f4f1b069b860521966ddae423ceeaa5ea2589e993db8ae56a9892015"
+    },
+    "Wikipedia/GreenTao/Sieve/CyclicLinearFormsLimitAssembly.lean": {
+      "sha256": "788634f9e843abd35d88822fd95f6814baed4453b41f5b9c758a717a94b75cf2"
+    },
+    "Wikipedia/GreenTao/Sieve/CyclicMajorant.lean": {
+      "sha256": "bbcf418e379bec96f3d194848dc3990d2e997f6bbf45f81a58f18e05e2c37741"
+    },
+    "Wikipedia/GreenTao/Sieve/CyclicMajorantSchedule.lean": {
+      "sha256": "6565022cf7c338ad082581761c8c9e0ff55adc12e6f79f3c129060fa6f9f7739"
+    },
+    "Wikipedia/GreenTao/Sieve/DivisorCoefficientBounds.lean": {
+      "sha256": "05fbc729a67131213ad94096bba7e47b142877fe5138a4bfa26f2c4e6e2c6299",
+      "ported": "fb5e5bff4c51bf6a2bf8cb7b8142b8d9a910b11fb64ffb3fd9ede64d330274d1",
+      "edits": [
+        [
+          2227,
+          2227,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/EulerProductControl.lean": {
+      "sha256": "32d2e7248debf2f0a3c137e006328d3968352320c34571b940665fe507e12416"
+    },
+    "Wikipedia/GreenTao/Sieve/ExceptionalPrimes.lean": {
+      "sha256": "0ea83310147444f7d48ad179b709b4f03fc773e321133898c2d73daec60cd396"
+    },
+    "Wikipedia/GreenTao/Sieve/FixedPrimorialSieveSchedule.lean": {
+      "sha256": "7abdf6f7003e24a3f12cae94a3d1828d11e1cb2c962cdf5dd136d3c3b123d51d"
+    },
+    "Wikipedia/GreenTao/Sieve/FourierZetaParameters.lean": {
+      "sha256": "635377bd35c50e2b3e05a94a77b1823763cbf384626e03263928c4a2c00d377e"
+    },
+    "Wikipedia/GreenTao/Sieve/GoodPrimeAffineRank.lean": {
+      "sha256": "6693e5fd8cb2c96ee0165914d06f952c3b4f02f8d4c5577bade34f245ef20fff"
+    },
+    "Wikipedia/GreenTao/Sieve/GoodPrimeLocalFactorBound.lean": {
+      "sha256": "db69e7a56ac486e36ca10b65ff17079cfcd5f1f73ed0c64cf893544cb6e10e71"
+    },
+    "Wikipedia/GreenTao/Sieve/LinearFormsExpansion.lean": {
+      "sha256": "951ce9654139c6657babc38a4465cbd64129d6ac6927cb9c3df0dcd68a036c78"
+    },
+    "Wikipedia/GreenTao/Sieve/LocalEulerFactors.lean": {
+      "sha256": "79d8839779592af35a0eebee46537246b9ea38a6b52f6573c5148f6bf789a431"
+    },
+    "Wikipedia/GreenTao/Sieve/LocalFactors.lean": {
+      "sha256": "209c21870f0fc2cf6da7daf25de9212f67aa38c6572c7bf05dedbc9d2952c1ce"
+    },
+    "Wikipedia/GreenTao/Sieve/MultivariateFourierExpansion.lean": {
+      "sha256": "aa2357a86963e16e7df73aca61f9ac80b91196eadce46e487f905d95b8416d11",
+      "ported": "0ae73ce096c004ccbb49274c6ce1f43512965ecd9a195f3f9110a4dd70dd2b59",
+      "edits": [
+        [
+          1555,
+          1555,
+          "\n    (f := fun q t => (ArithmeticFunction.moebius (d q) : ℂ) *\n      χ.cutoffFourierTransform t * divisorMultiplicativePhase R (d q) t)"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/PairedDivisibilityCRT.lean": {
+      "sha256": "7a3b71a298b951128a4e434e752c83ab36d90ee00ee43d8e9ab82a14c8d77702"
+    },
+    "Wikipedia/GreenTao/Sieve/PairedLocalFactors.lean": {
+      "sha256": "004091dd8725d5cda4b332c7ea6b2bc7aecacdb9b71de6f4c60d706481438ea0"
+    },
+    "Wikipedia/GreenTao/Sieve/PrimeHarmonicProductBound.lean": {
+      "sha256": "8f8128ba3512ed638203d47aac5f2cfcea5ee6c0d3ad4c4ee2283d4b24269957",
+      "ported": "0a8ab829f3e462158876a36e4804a55a92a1ce89cec7e7ab3da9547349dc1b41",
+      "edits": [
+        [
+          2632,
+          2632,
+          " : (0 : ℝ) < ((1 : ℕ) : ℝ)"
+        ],
+        [
+          11031,
+          11031,
+          "₀"
+        ],
+        [
+          11454,
+          11454,
+          "₀"
+        ],
+        [
+          14726,
+          14726,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/ReducedResidueCyclicLinearFormsAssembly.lean": {
+      "sha256": "f55eaca556dcd2758e4e19dcb9ec5b8c8be484b1137e4aeeaea3f3e2d4e29e61"
+    },
+    "Wikipedia/GreenTao/Sieve/SelectedCFZAffineLocalProduct.lean": {
+      "sha256": "ec79155fa537ab7b3900d37ac366023a75c319e59f534b0a30ea09c526005c56"
+    },
+    "Wikipedia/GreenTao/Sieve/SelectedCFZDivisorEulerBridge.lean": {
+      "sha256": "2185fa1131bbcccc2c6f4b6925f767905ce47b46d188163fa4c17af40dfce739"
+    },
+    "Wikipedia/GreenTao/Sieve/SmoothCutoff.lean": {
+      "sha256": "59f8490acb860a2bcdbbeacb889cd8e4965369365d3a9275b49f57d2615902ae"
+    },
+    "Wikipedia/GreenTao/Sieve/SmoothCutoffFourier.lean": {
+      "sha256": "9040a28d8d353eb221f0a5ea91d7c7c93785d40c8e1bf247278970027340b55e"
+    },
+    "Wikipedia/GreenTao/Sieve/SmoothCutoffFourierProductTail.lean": {
+      "sha256": "03229cf25099f27c49e897add7896e8da25d62d854bd9366d4e07b2c3d25bb0e"
+    },
+    "Wikipedia/GreenTao/Sieve/SmoothCutoffFourierTail.lean": {
+      "sha256": "f82ff49af3d3115e063a0b1fb9aa5f6ec560cbb71076366c9d2da03cd34ce816"
+    },
+    "Wikipedia/GreenTao/Sieve/SmoothMajorant.lean": {
+      "sha256": "abcadfdde87d58a68e97a8a8d5ef99a04808cb8d1a459b8a4ffe6541b8302260"
+    },
+    "Wikipedia/GreenTao/Sieve/StandardCyclicLinearForms.lean": {
+      "sha256": "cd30c54816d4f1472d7804c813977203ab96a212e4d7c3be302a949fc67f13a9"
+    },
+    "Wikipedia/GreenTao/Sieve/TruncatedDivisorSum.lean": {
+      "sha256": "c08e5d9c7359c0f559f1b36b06f05fbe34d62f3ff328cf873f15b4d0d6d534b3"
+    },
+    "Wikipedia/GreenTao/Sieve/UnrestrictedPrimeSupportEulerSeries.lean": {
+      "sha256": "585d9ad6967ace9e63aff3bb5ca76ca2a8bbcb6bff25ddf19dd44251d7efe341"
+    },
+    "Wikipedia/GreenTao/Sieve/WTrickedEulerCorrection.lean": {
+      "sha256": "b7b45d5c67e3f4f12b7b9104acbc106d1901672cee723c18d10a3bee931fe498"
+    },
+    "Wikipedia/GreenTao/Sieve/WTrickedEulerCorrectionLimit.lean": {
+      "sha256": "519dc4227df90a31dafbdfa61723b9954c12e525b6f7ecf2596eb13123cc5d2c"
+    },
+    "Wikipedia/GreenTao/Sieve/WTrickedFourierNormalization.lean": {
+      "sha256": "8b79fcca8da5624ddb172654d1f186872abfea9e6aef3842cf0d081976d1f08a"
+    },
+    "Wikipedia/GreenTao/Sieve/WTrickedGoodPrime.lean": {
+      "sha256": "71cff8052e6c0444bae3b28cf50b8c1daee63502f69be21dfefb1c644b43d5cb",
+      "ported": "2e01415aa376fa8851e0d05bd77fb0abd7fbbbe0a390fb718e42a41fb166f204",
+      "edits": [
+        [
+          16964,
+          16964,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Sieve/WTrickedLocalFactors.lean": {
+      "sha256": "96ccdf1e296d70e431aaba32dae74f260e6426fe18aea1415cc1b9a82576eecb"
+    },
+    "Wikipedia/GreenTao/Sieve/ZetaEulerProductIdentification.lean": {
+      "sha256": "4ad7b9de16e1a84d48604a3651fcf5075412f7ebcaeac2b107c7ba465c42aaf7"
+    },
+    "Wikipedia/GreenTao/Sieve/ZetaNearOne.lean": {
+      "sha256": "74ad1726fca44f0a88a3d1c7690896d20a91047ef527d0c5a0f6879ce6b8a53b"
+    },
+    "Wikipedia/GreenTao/Transference/BoxNorm.lean": {
+      "sha256": "f8d3e120fd1dee5dc1643a5890398e09b72f411d98b2ddc34d11ab957d2085a1"
+    },
+    "Wikipedia/GreenTao/Transference/ConvolutionClosure.lean": {
+      "sha256": "ca4b8623c3810290667be138579bcbaa09a8f993219a188bd6efb5d64def7adf"
+    },
+    "Wikipedia/GreenTao/Transference/ConvolutionMoments.lean": {
+      "sha256": "378463c321b5ac026c570b4cddba8f39d4387f3115227dd098ac1eb5843fdd53"
+    },
+    "Wikipedia/GreenTao/Transference/Densification.lean": {
+      "sha256": "54ccd5afc348afc6d878f2d4c93d47f1cdc76193724ac0c5cb282b83d60f1f7c",
+      "ported": "2eff441210c990030c0c2b607d2b0145e90c148b25fcab580efbb6d8cd1f5b07",
+      "edits": [
+        [
+          11750,
+          11750,
+          "₀"
+        ],
+        [
+          15276,
+          15276,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Transference/FaceMoments.lean": {
+      "sha256": "711df1d3f3b4d638a53f6ecbdb03c37645022e2b3f70cac9ff6ca0fc9d3afdc5"
+    },
+    "Wikipedia/GreenTao/Transference/GeneralRelativeSimplexStep.lean": {
+      "sha256": "00d98a884a065c7ab5e3c51a6e79def36649832a4f5035227687e054c0a5ebdc",
+      "ported": "dbfa3c0afaf333b6169ee45417f5778830ec07f512e0deaec262b4f4b5a0ab93",
+      "edits": [
+        [
+          5827,
+          5827,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Transference/ProjectedFaceCutClosure.lean": {
+      "sha256": "3b1616d11fee1f65c2f63655e13dd53bdeb10806a8ffbda737bdbbb5ced058f7"
+    },
+    "Wikipedia/GreenTao/Transference/ProjectedMajorantExpansion.lean": {
+      "sha256": "a04b3f307bef4e057d474fa1f9d7035e1ccf2a53ef41575d96e8849af60fc04c"
+    },
+    "Wikipedia/GreenTao/Transference/ProjectedMajorantMoments.lean": {
+      "sha256": "22051e77daca24d39835de103461b4680aa1275890806076ded5f16f9119b996"
+    },
+    "Wikipedia/GreenTao/Transference/RecursiveRelativeCount.lean": {
+      "sha256": "8b50ff5e9c71a9add9aaa8c707af067008f1bd1b229828b8d1aa56bfa6b26ac3"
+    },
+    "Wikipedia/GreenTao/Transference/RecursiveRelativeSimplex.lean": {
+      "sha256": "0fd1e67b97437f94d2453c4d7217e49dbecb1baf37d39eb27d82892505a37c54"
+    },
+    "Wikipedia/GreenTao/Transference/RelativeCountingCertificate.lean": {
+      "sha256": "3c9d30161115a7ea986935fbe906adcc0d9e6a9aa162067b0186f980343ceac3",
+      "ported": "d5258609b82ece9ed28c3d57b4f7c406b490cd5db653ed8bd9200f9702e0fcf0",
+      "edits": [
+        [
+          11193,
+          11193,
+          "₀"
+        ],
+        [
+          12825,
+          12825,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Transference/RelativeCountingDecoder.lean": {
+      "sha256": "360851b913448ce6e14c75aea003130c9607f7ba51e6f56f6fbbfbe7c63d5b49"
+    },
+    "Wikipedia/GreenTao/Transference/RelativeCountingDecoderStep.lean": {
+      "sha256": "8a989622a3ac06ebdc73a5318a783b1df0cb24bea72ab5aed3d9edc12f2e53f3"
+    },
+    "Wikipedia/GreenTao/Transference/RelativeCountingDecoderTerminal.lean": {
+      "sha256": "480d7d389d284c0f9f788a9787a39192eecea38389f7c3f2d73400f881aebab9"
+    },
+    "Wikipedia/GreenTao/Transference/RelativeCountingErrorSchedule.lean": {
+      "sha256": "12aa7e9d0695e5efc8cfa2d552050144ba225021ac9ce1e3f413976f7b6fe34f"
+    },
+    "Wikipedia/GreenTao/Transference/RelativeCountingHeterogeneousMask.lean": {
+      "sha256": "e1ea325581811c99d73ce90952007bf98780bfafe4267d84fca519f6ad193cb9",
+      "ported": "72854ab042c2ff0705ba7fdd8ec210ad0b01ad2ef6391f337bfbcb7aa57a06f6",
+      "edits": [
+        [
+          41487,
+          41487,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Transference/RelativeCountingInduction.lean": {
+      "sha256": "378794adfd2eb6f8d272f227e9bbdee0da6999b990f268a87b62486f89ba0bb7",
+      "ported": "b32a427469cd1879400df386710f153cb0671e18ff82b7e69c983e28a05da80b",
+      "edits": [
+        [
+          6282,
+          6282,
+          "₀"
+        ],
+        [
+          64737,
+          64738,
+          "ind"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Transference/RelativeCountingParameterSelection.lean": {
+      "sha256": "25afee882d92c17cf628319de7aaa9374aa66ac85f5966a504cb197d5993b7ed"
+    },
+    "Wikipedia/GreenTao/Transference/RelativeDensification.lean": {
+      "sha256": "d26b9612db93c0d6578dbcccf0b5bba0bdc1a72276e92db12b344e3133826a2b",
+      "ported": "d4cf1b59fb594c445299d40e13a0d24c35aa731ff6cb22ef591b30bca6c098a7",
+      "edits": [
+        [
+          2427,
+          2427,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Transference/RelativeDensificationIteration.lean": {
+      "sha256": "956be5c30ec3eb374ea30a38c42fa4fc8a4043b02feab65f5ea0e88e623a5d7f"
+    },
+    "Wikipedia/GreenTao/Transference/RelativeSimplexComparison.lean": {
+      "sha256": "61593a73ca363c5bc794e4df4268ec6dbd5d55be0019bab43260b8b9585cbc9d"
+    },
+    "Wikipedia/GreenTao/Transference/RelativeSimplexIteration.lean": {
+      "sha256": "b337c97febdf5fa05e902b555ead9335fcfeec5d2844de4f958fd876dcfa9b50",
+      "ported": "bca6daecc5c92c0380392b9470b6f8d870a2d96f800bd7457c4467af60ead49f",
+      "edits": [
+        [
+          5422,
+          5422,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/GreenTao/Transference/RelativeSzemeredi.lean": {
+      "sha256": "fefee87a66fc724c78fd1bfd0ac93d7e3dfbb53ce681fa170080915b5e341540"
+    },
+    "Wikipedia/GreenTao/Transference/StrongLinearForms.lean": {
+      "sha256": "3aa8b69ded584c1b55416792c1d1b93897cccf6159e93d3c4b3532014b26b39d"
+    },
+    "Wikipedia/GreenTao/Transference/WeightedStrongLinearForms.lean": {
+      "sha256": "5711cde59e98f812f0ae9a3d955b5d807741bbd154b09debec1cc6acac7c2007"
+    },
+    "Wikipedia/GreenTao/Transference/WeightedStrongLinearFormsCS.lean": {
+      "sha256": "9a34b68090da347fa9bfb2f2b3049824b333f194c98f31a4243eadfb1c9157fb"
+    },
+    "Wikipedia/GreenTao.lean": {
+      "sha256": "e2c64aa3b43ed8b1e65d935ca4c7a42f8da59897c4fb62f834fbdff90dc40bca"
+    },
+    "Wikipedia/SzemeredisTheorem/ArithmeticProgression/Count.lean": {
+      "sha256": "49b12572a37702b3e86e74857025f59cfc1dc65c58a0e1765a2877fedec4b8b5",
+      "ported": "d10a528bca5149e16ce616b577d1219c7fea3b70cc9615851ac3ed4ca0261dbb",
+      "edits": [
+        [
+          2460,
+          2460,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/ArithmeticProgression/CountExtraction.lean": {
+      "sha256": "c2826db26b36d3fc9038b16e662ddf92b6fb9e660682c76425aba2a751489338"
+    },
+    "Wikipedia/SzemeredisTheorem/ArithmeticProgression/ShortInterval.lean": {
+      "sha256": "8a789c33d13b8ac20ddc965e07138db9e48e49b0f27db23a52bb8d9c86302417"
+    },
+    "Wikipedia/SzemeredisTheorem/Finite/Bonferroni.lean": {
+      "sha256": "c85a0bbad6179d93d74a37c826b61f0640daee86d9ceb90dba2e342e4b1407d0"
+    },
+    "Wikipedia/SzemeredisTheorem/Finite/CauchySchwarz.lean": {
+      "sha256": "90d359c35e2b9a4d4be1a199438196b2cb3651198dd542cd33a0b45ff95d2082"
+    },
+    "Wikipedia/SzemeredisTheorem/Finite/Mean.lean": {
+      "sha256": "0627b3feed325056c17ba55e1736711c63be462f56eadd043cbfdf3305f6d826"
+    },
+    "Wikipedia/SzemeredisTheorem/Finite/ProductMean.lean": {
+      "sha256": "2808c4edaed2f93176e392280940c8f01989131bc616cf45d119cdb605cf6b40"
+    },
+    "Wikipedia/SzemeredisTheorem/FormalConjectures139.lean": {
+      "sha256": "934db5f967e507d618dbce7864335928cc2e373d1027998e700929efe3d7bf56"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/APCorrespondence.lean": {
+      "sha256": "8951332ec5ffab474876dede38b59576f11c96e7d32043b8d936b30e97fbb69b"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/APRemoval.lean": {
+      "sha256": "a824202cc2168161838e587f9b53e20fd5897c8a5d7ba40684b990d72d0c2059"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/AdaptiveCoarseTargetRegularity.lean": {
+      "sha256": "d8ad2599058f5cc918fb770878d43c9591519b9f076b43d8df304b3806524373"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/BoundaryBernoulli.lean": {
+      "sha256": "7c56215d85a962ce16d88088380ccab504ddd11195a02896210e9b72a4bc2315"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/BundleCountingRecurrence.lean": {
+      "sha256": "1e2d3a0869182cc6221e58b4601ba06174c63f43743748a874a6726271ff60bf",
+      "ported": "67014cfea1457fd3c5c9ecca6e9612d7a77892272eefd40cddf3e82562f32a13",
+      "edits": [
+        [
+          4361,
+          4361,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/CoarseAtomBridge.lean": {
+      "sha256": "1741e55536ea78d28b9675be0f7eb0b6791dbb7a3777aa3c90f9095bfd1b8029"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/CoarseConfigurationCounting.lean": {
+      "sha256": "53c85b552045a47a1cbfe63742528f74f7406f5ac979c011c4421aa210ac1a7b",
+      "ported": "77625c1eaf55694b745f1161c28149d01eca525b68a7fc721b57a5c6dea789d4",
+      "edits": [
+        [
+          37935,
+          37935,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/CoarseOrderedRemoval.lean": {
+      "sha256": "8bc43b14f84439724c805ab062d2dead603eb5ef84ddb9e756e693e42a337c26"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/CoarseTargetRegularity.lean": {
+      "sha256": "bd066c6611e3fef3a72a154292bd957fd9da8e91afd511612c58237c9f663499"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/ConditionalAverage.lean": {
+      "sha256": "80b6893661725017a4baf2091766249682c01549e86c10cbbefd9b8c2a17a7f5"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/ConfigurationWeightedDefect.lean": {
+      "sha256": "b44dcbcf30ef158be289faf383cdf477e7f9c969542659470e77f924dd5c574f"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/Energy.lean": {
+      "sha256": "f06741df59642fafaecf91adbdca15eaf27c38214962821c14a21964421f8f3c"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/FacePartition.lean": {
+      "sha256": "f9c2d58b5dd1ac800cdb3359551d8cc28858a73dbb3c669f58e62f0f468c3700"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/FamilyRegularity.lean": {
+      "sha256": "e1d7ca35822101809dca305033b9fd1fcb77d6af8318ff61c4095322912cc603"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/FullOrderedRegularity.lean": {
+      "sha256": "cd78f871a751af4d7f96dca763e08b64095c7a36b11eb5bb4987c3abfa0b562e"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/GeneratorCells.lean": {
+      "sha256": "da26ba2ba4d65a22898c22f62a9acb9be86109e2e5d2e2dc7c7bfa56910921ff"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/GrowthFunctionComplexRegularity.lean": {
+      "sha256": "014a926cd0078c928b6ee5dd5e3124abff90b6a7800b82e5e7ba099dae76e298"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/GrowthFunctionRegularity.lean": {
+      "sha256": "7ef25b3a29a8c451d85c88e95c37c34e2c4386700e51fae8b7ace060c690f4b5"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleConfigurationBridge.lean": {
+      "sha256": "c590c4d5971644bfea571882b7b299f3112e2e751d955b4b721891a38ed29639"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleConfigurationStep.lean": {
+      "sha256": "5f8a48f958a999d50b20911dbedcca39e87301633a1cb52784b75c6780c64190"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleCounting.lean": {
+      "sha256": "541ac4482da534e79d7cf29c2ebb89165d9c61b6078550bd26a23802332d21f6",
+      "ported": "cb2cf19adb0ca3150ac1792a2aaf0357c1ac93c9654fa112c374f9fc8feae0d1",
+      "edits": [
+        [
+          9542,
+          9542,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleDuplication.lean": {
+      "sha256": "f49bda32eb115166bbe359808dc708939c12383ff3dd890b71123f3e611a796e"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleEnvelopeSelection.lean": {
+      "sha256": "c1ef240194e8e2136e589be2da6e34cf4147b9a37994804ef0c918ad7acca56e"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleFiltration.lean": {
+      "sha256": "ae2dd57c21cd218bd35e3db6fb9584e0ae13c7fef962b620686f0e33a3815239"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleFrozenCut.lean": {
+      "sha256": "2df29e28e668915c99415460f76bab12903b39ebfe43907bba6a7f6b113745b1",
+      "ported": "cc4586ba46303b6697ad87eaea170d702840df23d22b10b36628c65be40d2473",
+      "edits": [
+        [
+          12978,
+          12978,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleFrozenUniformity.lean": {
+      "sha256": "5b13b2c7c961c6d6f9db1fb5dcc82c7c08fba95b0b628f867ad2639afe5e2fba"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleGeneralizedCounting.lean": {
+      "sha256": "b2969caa6467eb5303cd0d684f9d906addeadf174570a6569ee33f46511636f2",
+      "ported": "6cd6c76f86a9462c08ad1e2dfe3e002db433d260aa16f6129ae9bb97fe330cf3",
+      "edits": [
+        [
+          9212,
+          9212,
+          "₀"
+        ],
+        [
+          14811,
+          14811,
+          "₀"
+        ],
+        [
+          19491,
+          19491,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleIndicatorDuplication.lean": {
+      "sha256": "66f665dfdf22eb61ac460941ceb2e739b5417c1079b3ad5afa65328914ea5f14"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleRelativeCounting.lean": {
+      "sha256": "a9a2041a5634638dd57618c074a40fc30c021c0438b5c48d18cef62d12b841ec",
+      "ported": "b4170ad629fef2c7c843c64e8050f1152c232cce4d92999870909585631fa4ee",
+      "edits": [
+        [
+          6701,
+          6701,
+          "₀"
+        ],
+        [
+          12902,
+          12903,
+          "ind"
+        ],
+        [
+          12998,
+          12999,
+          "ind"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/HypergraphBundleSourceGoodnessBridge.lean": {
+      "sha256": "ffc13d18ca5cd579c99632822e338afaf06e6521edc7374ad1b3dadf13c9fabe"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedAtomEnergy.lean": {
+      "sha256": "38c20a1e255a3e89cf61321ceb472aeef1024944396b32e1c9776188098548e7"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedBoundaryPartition.lean": {
+      "sha256": "e952d5ce70a71a090daf3075922858dc2f574451ff2a61238f0428337281d787",
+      "ported": "9b1b9f010baee1814d9b5218f451ccd41d53063a88c44260c271e8524a0bc1bd",
+      "edits": [
+        [
+          8516,
+          8516,
+          "₀"
+        ],
+        [
+          9429,
+          9429,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedCellLifting.lean": {
+      "sha256": "5eacebe85e89a901b544ebfcd9d4242d190dc151770d8ed5a33f1fe3aea38185",
+      "ported": "6f31f56957714b1f271acd46e7f9936830c909162fda5cdf124d2f9b503968fe",
+      "edits": [
+        [
+          21878,
+          21878,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedConfigurationCounting.lean": {
+      "sha256": "bec4d8cbeb3790837fead2c03373f08531bda893f7d3121ea4b1f72065f51874",
+      "ported": "60f3cc8b57c37d874fb0b38e4db5d0787e2fdd52335d7af9e5cb672f72736ed0",
+      "edits": [
+        [
+          15118,
+          15118,
+          "₀"
+        ],
+        [
+          18768,
+          18768,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedCounting.lean": {
+      "sha256": "8d6dafbd13538006616057971112f4570568eca33a8534a7b57161454f815dab",
+      "ported": "1dff421ea48ececcc11a5e73b7c883ee6c4ff0a0154194287c10da07ce07a2f6",
+      "edits": [
+        [
+          9863,
+          9863,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedEnergy.lean": {
+      "sha256": "f8861fa87c3fd981b62af512273a2354a011e2c7a37966b93b8a65da4a930bc1",
+      "ported": "ca45a8cb924db7fcc90a4080c22c3d10d0c768d79e6debac9b80a774449ada88",
+      "edits": [
+        [
+          6771,
+          6771,
+          "₀"
+        ],
+        [
+          7084,
+          7084,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedFullBoundary.lean": {
+      "sha256": "502c064f70fd16124a5bc8b3a57fdf16beb3e1aa5f2a25523a5756ef051e532b",
+      "ported": "b3d9955f930e65d90c6eaa923c11ef24f6a103436da9b34abdd7f74a412659d1",
+      "edits": [
+        [
+          12384,
+          12384,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedGoodAtoms.lean": {
+      "sha256": "89cfd5e2802c82d60f58092fa9cad7a26e185b88da79a11e676fb24eedbc3ac5"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedPattern.lean": {
+      "sha256": "897bfc0004569f3befaa3fdd784d3cc38b8b19f07dd0c07415b78d2a20b4950d"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedPatternPartition.lean": {
+      "sha256": "643129b1770334056a517a97b5100129aa95d241777744c5a4a8728f00e7b0ac"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedRegularizedCells.lean": {
+      "sha256": "fa1cdd91bd853457b95e2fd02fb0239875af7af722fb63ed89134f4dbba132fe",
+      "ported": "c4c40de11c3016548292cef8be1c978df25cb4d4af97b730c3fd7c74c5949c8a",
+      "edits": [
+        [
+          13573,
+          13573,
+          "₀"
+        ],
+        [
+          14850,
+          14850,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedRemoval.lean": {
+      "sha256": "3cafd300b0796ce1aa201cc3ba46c4a45a13b26d798ee77716829c0c026cceec"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedRemovalAssembly.lean": {
+      "sha256": "be925f67c05700c6391ef447a8bc905e839b411c75d2526047397b62de668c24"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedRemovalParameters.lean": {
+      "sha256": "fbe508e44a19147cb693bc5615caf596db54f8bba216916934fcf2f9996371e0"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedRemovalTheorem.lean": {
+      "sha256": "8199188ea9ca7e92125a79aa30c58e37f368092bf65ba2dbd11fd33b8d82bd3e"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/OrderedSimplexBridge.lean": {
+      "sha256": "33144031efd7eb8eefaed9ad2f3aceb87c374519a58f0d82fc7d91890e88230e"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/PreliminaryOrderedRegularity.lean": {
+      "sha256": "f186cfe9c79e03c0077bee3468326dd11c19934e4a543417148095d29eeb5170"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/RankwiseBundleEnvelopeSelection.lean": {
+      "sha256": "34f639ae417f50b713d7644a211f7468342b557002f36bf500986b944683d5ec"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/Regularity.lean": {
+      "sha256": "fb79f692e99a7c007654ba3e06ea093abefd3094208e5eb61c1bb719a8f6333f"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/Removal.lean": {
+      "sha256": "7d631cfcd93ec1e05ab4949b4be522b586fc4e70be81595feebd1834085cc567"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/Simplex.lean": {
+      "sha256": "46d2249377fc62dfa8265b034e34771d7b1775ad2bbdb503e48fdc2345ac5537",
+      "ported": "683a80912e864b5afc14290a356ab292fd1406ca8696fb22968d37488a0f08c0",
+      "edits": [
+        [
+          2445,
+          2445,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/SourceFullBundleCounting.lean": {
+      "sha256": "9dd079f3e671991369e256d3fcfe4a27de8687a8effc10839870fec599a3cfcc"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/SourceFullBundleRemovalAssembly.lean": {
+      "sha256": "d4cee706f07a1bbcc93203108d31afc817fc4b431b71abf520ade93f9fe0684a",
+      "ported": "ebce192ee36ad3445c306b52cb5495f6741b4b429a75407c4ef49c5b25235d58",
+      "edits": [
+        [
+          11937,
+          11937,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/SourceFullBundleRemovalParameters.lean": {
+      "sha256": "b086449e55a2105c2bfedfa60ae924bd0692e0e0110282fa1b110976ab3a197a"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/SourceFullCoarseTargetRegularity.lean": {
+      "sha256": "d5059c92f9c51b83dbfb745ee35cd4193b07a4ba9506b0faca7527a79428cb9a",
+      "ported": "644f35193b3550b8b528c0e8e34707822d777e73fcd0764a9273ba09f67e250b",
+      "edits": [
+        [
+          21878,
+          21878,
+          "theorem cast_ceiling {k r l : ℕ} {F : NatGrowthFunction}\n    {a b : Fin (r + 1) → ℕ} (t : Bounded k r a F l) (e : a = b) :\n    (t.castInitialBound e).ceiling = t.ceiling := rfl\n\n"
+        ],
+        [
+          29913,
+          29916,
+          "Bounded.cast_ceiling _ (lowerInitialBound_sourceFullStageBudget\n    initialBound F topScale lowerBuilder i).symm"
+        ],
+        [
+          30378,
+          30378,
+          "\nprivate theorem bounded_branches {k r : ℕ} {a : Fin (r + 2) → ℕ}\n    {F : NatGrowthFunction} {f : ℕ} (t : ℕ) (u : ℕ → ℝ) (b : ℕ → ℕ) (L : ℕ)\n    (v : (i : Fin L) → Bounded k r (lowerInitialBound a b i) F (F t))\n    (h₁ : ∀ n, 0 ≤ u n)\n    (h₂ : ∀ n, (Fintype.card (OrderedFace k (r+1)) : ℝ) < b n * (u n)^2)\n    (h₃ : 0 < L) (h₄ : f ≤ t) (h₅ : a (Fin.last (r+1)) ≤ t)\n    (h₆ : ∀ i (P : (v i).plan.schedule.Landing),\n      u i.val ≤ sourceFullCommonTolerance F ((v i).plan.scale P))\n    (h₇ : (Fintype.card (OrderedFace k (r+1)) : ℝ) / L ≤ 1 / (F t : ℝ)^2) :\n    Nonempty (Bounded k (r+1) a F f) := by\n  let w : SourceFullCoarseTargetSchedule k (r+1) a F f :=\n    node t u b L (fun i => (v i).plan) h₁ h₂ h₃ h₄ h₅ h₆ h₇\n  refine ⟨⟨w, finiteMaximum L (fun i => (v i).ceiling), ?_⟩⟩\n  intro P\n  cases P with\n  | node i V =>\n    dsimp only [w, node]\n    change nodeScale t (fun j => (v j).plan.scale)\n      (AdaptiveCoarseTargetSchedule.Landing.node i V) 0 ≤ finiteMaximum L (fun j => (v j).ceiling)\n    rw [show (0 : Fin (r+2)) = (0 : Fin (r+1)).castSucc by rfl, nodeScale_node_castSucc]\n    exact ((v i).scale_zero_le V).trans (le_finiteMaximum (fun j => (v j).ceiling) i)\n\nprivate theorem stage_control {k r t : ℕ} {a : Fin (r+1) → ℕ} {F : NatGrowthFunction}\n    (U : Bounded k r a F t) (x : ℕ) (hx : U.ceiling = x)\n    (P : U.plan.schedule.Landing) :\n    growthRegularityStepTolerance F x ≤ sourceFullCommonTolerance F (U.plan.scale P) := by\n  unfold growthRegularityStepTolerance sourceFullCommonTolerance\n  apply one_div_le_one_div_of_le\n  · exact_mod_cast F.positive (U.plan.scale P 0)\n  · exact_mod_cast F.monotone ((U.scale_zero_le P).trans_eq hx)\n"
+        ],
+        [
+          32011,
+          32194,
+          "exact bounded_branches (a := initialBound) topScale tolerance budget length next"
+        ],
+        [
+          33082,
+          34026,
+          "exact stage_control (next i) _ (sourceFullStageNext_ceiling\n              initialBound F topScale lowerBuilder i) P"
+        ],
+        [
+          34198,
+          35052,
+          ""
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/SourceFullGoodAtoms.lean": {
+      "sha256": "3511cb54e7686fa7b29fdd6017d2d0d5c15cdf1b9d51378e452207b2cf4ffa52"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/SourceFullOrderedRemoval.lean": {
+      "sha256": "97638036a5f65fd9abf0436076acef970d4c171c05fcfa5c4127572cad4b8ed8"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/SourceFullRankwiseBundleCounting.lean": {
+      "sha256": "d3c9a116a40a813de62eb1223c548c8f44b2dc40c63244c59246cf60821afc71",
+      "ported": "f1302460f83e185c5094c43f772e2d96c41d586bd80c84e380385daeea720236",
+      "edits": [
+        [
+          9785,
+          9785,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/StrongFullOrderedRegularity.lean": {
+      "sha256": "590a9eec98fabcf0982c13fa847107f7466ce2bde21b98a10e9bb4062200e6ff"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/StrongOrderedComplexRegularity.lean": {
+      "sha256": "102b8f29cc991bdc22889454370c303b2010bb52943000953db3d7afbd99df8a"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/StructuredCleaning.lean": {
+      "sha256": "5fbdb0ed4e23e12d83176d1ca366d3270294f9a9341d7c17ae7f116da7d9c46d",
+      "ported": "c4ccc4d55b09037acbcd4c44c812a204de181828e699559d20614ea2652ac701",
+      "edits": [
+        [
+          15745,
+          15745,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/TowerDominatingGrowth.lean": {
+      "sha256": "2b931be12092421a36bd33f3d5790f380c680e8065978a9e925e7aabd033d52e"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/Unweighted.lean": {
+      "sha256": "c3063c84b6ed1226585eb469235cc59818c2a9492b101fd2d6d5f83391ed2d06"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/WeakCounting.lean": {
+      "sha256": "11863d708a368ce7f9114727cc5c1e743604ea7fb1724078f4bf3c4a2a1dfcd2"
+    },
+    "Wikipedia/SzemeredisTheorem/Hypergraph/WeakRegularity.lean": {
+      "sha256": "0f596b2430dc9004641897254f80c89c57c363c79fb9d133cf8c65b8c2ec6e0f"
+    },
+    "Wikipedia/SzemeredisTheorem/LinearForms/Basic.lean": {
+      "sha256": "5841144ff094a5b01e835730c2868852f075fad9182066da3350165922fe409c"
+    },
+    "Wikipedia/SzemeredisTheorem/Main.lean": {
+      "sha256": "4e4f8a4bd98ce7b982a1d86b2b342c81b63093469dcd5ff909b8f4c3aeaf5876"
+    },
+    "Wikipedia/SzemeredisTheorem/Statement.lean": {
+      "sha256": "3c614a21069a62426b84767abc4c0726b3e7bf9591824b23a25a9e05ec93993b"
+    },
+    "Wikipedia/SzemeredisTheorem/Szemeredi/OrderedRemoval.lean": {
+      "sha256": "ffc1c3b2d21aee80dff1b74fd173c05992701060fb4d5174347f396eb0446270"
+    },
+    "Wikipedia/SzemeredisTheorem/Szemeredi/Weighted.lean": {
+      "sha256": "e765b30659a717dfbc652eb0a6f831cc5f7daedb15097ec7644763dee22ff196"
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/APCut.lean": {
+      "sha256": "d93417238bfe8e4698619b968e6bed5853ecd344ac8bd4c6a1d6a620396a6435"
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/APSimplexCut.lean": {
+      "sha256": "58e21bf30669307a9d3ef0b7e898069c91d6dda234ff190ec97639c4bcfdb89c"
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/BooleanCutReduction.lean": {
+      "sha256": "3f36a7309a608d83ea7cecd09a95d6fe790bb89af28a9b56c7eb33ed8277a57d"
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/CutDiscrepancy.lean": {
+      "sha256": "35417d5d990c6abc157f13e82cf4dde9b916975a464b730b552faef11b346020"
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/CutTransport.lean": {
+      "sha256": "38bcd48f74429bf2e85257c8b52ee86785c5fa94f1574569f8d9a9d28a903e6b"
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/DenseModel.lean": {
+      "sha256": "60b9272d1ced45de76a0216cd83cfbe27b62fadcaaa2cb6d6fb0a622966e1db3"
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/GeneralizedConvolution.lean": {
+      "sha256": "6bf97deaeed7408eb56057fd1799962b36f472b60e62f7c84cd3941ad3e511aa",
+      "ported": "3f1c465ef715fe2a30d3f12b74e0875b81956a18e7aa6d66f4e432b0fe126732",
+      "edits": [
+        [
+          4647,
+          4647,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/PolynomialApproximation.lean": {
+      "sha256": "f98bf6379105290307ade19dbdbd82b59ce8b429ad24fde7bbc538b754170f40"
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/SimplexCounting.lean": {
+      "sha256": "7fe8843ac7ebd1ab8018b38390a79b86ce18b442acfe63f42dde6d64bdfa6862",
+      "ported": "5ac9e1f69a4bd3ba1f96104fb90dfbc3fb75d894e718ada3cdd8f0ec7d14062a",
+      "edits": [
+        [
+          1960,
+          1960,
+          "₀"
+        ],
+        [
+          2266,
+          2266,
+          "₀"
+        ]
+      ]
+    },
+    "Wikipedia/SzemeredisTheorem/Transference/SimplexTelescoping.lean": {
+      "sha256": "f2f2d9268bbf08c2590f424d1a9cefa2e51f163fc45b3c940e4ad9a3e3020d07"
+    },
+    "Wikipedia/SzemeredisTheorem/UpperDensity.lean": {
+      "sha256": "d16da4af18f9b84c723c75a5eba8447951a6a889ff0f32b3ef7d7bdc410f6a1d"
+    },
+    "Wikipedia/SzemeredisTheorem.lean": {
+      "sha256": "64c2b9be19d89b853661702d139e8accd80e4839cbdc17c24384fd0951a88e17"
+    }
+  }
+}
